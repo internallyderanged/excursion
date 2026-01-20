@@ -10,6 +10,10 @@ body {
     text-align: center;
 }
 
+header {
+    margin-bottom: 25px;
+}
+
 h1, h2 {
     color: white;
 }
@@ -17,11 +21,13 @@ h1, h2 {
 h1 {
     font-weight: normal;
     font-size: 50px;
+    padding: 36px 0px;
 }
 
 h2 {
     font-weight: 300;
     font-size: 42px;
+    padding: 30px 0px;
 }
 
 p {
@@ -29,6 +35,41 @@ p {
     font-size: 21px;
 }
 
-#copyright {
-    text-align: right;
+a {
+    color: aquamarine;
+    font-size: 16px;
+}
+
+.guide img {
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: auto;
+}
+
+.guide p {
+    padding: 0px 5px 20px 5px;
+}
+
+.soon img {
+    margin-top: 25px;
+}
+
+.soon h2 {
+    margin-bottom: 15px;
+}
+
+footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+    color: gray;
+    padding: 21.5px 10px;
+}
+
+
+footer i {
+    font-size: 1.18em;
+    position: relative;
+    top: 1.5px;
 }
